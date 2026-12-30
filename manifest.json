@@ -1,0 +1,12 @@
+{
+  "$schema": "https://artworks.studio/schemas/plugin-manifest.json",
+  "id": "artworks-studio-plugin-effect-rain",
+  "name": "Scene Rain",
+  "version": "0.1.0",
+  "minAppVersion": "0.11.0",
+  "description": "Deterministic procedural rain.",
+  "author": "Art.Works! Studio",
+  "runtime": { "sandbox": { "sceneEffects": "./dist/sandbox.js" } },
+  "contributes": { "sceneEffects": [{ "id": "scene-rain", "provider": "./dist/sandbox.js" }] },
+  "permissions": []
+}

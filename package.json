@@ -1,0 +1,14 @@
+{
+  "name": "@artworks-studio/artworks-studio-plugin-effect-rain",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "description": "Public scene-effect plugin for deterministic rain.",
+  "main": "./dist/sandbox.js",
+  "exports": { ".": "./dist/sandbox.js" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/cnichte/artworks-studio-plugin-effect-rain.git" },
+  "scripts": { "build": "esbuild src/index.ts --bundle --format=esm --platform=browser --outfile=dist/sandbox.js" },
+  "devDependencies": { "esbuild": "0.21.5" },
+  "files": ["src", "dist/sandbox.js", "manifest.json", "README.md"]
+}
